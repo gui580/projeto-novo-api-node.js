@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "nome": "Lucas Andrade",
+    "idade": 17,
+    "trabalha": true,
+    "hobby": "Programar jogos",
+    "corPreferida": "Azul",
+    "comidaPreferida": "Hambúrguer",
+    "umaCoisaQueAma": "Tecnologia",
+    "umaCoisaQueOdeia": "Acordar cedo",
+    "materiaFavorita": "Informática"
+  },
+  {
+    "id": 2,
+    "nome": "Ana Silva",
+    "idade": 18,
+    "trabalha": false,
+    "hobby": "Ler livros",
+    "corPreferida": "Rosa",
+    "comidaPreferida": "Pizza",
+    "umaCoisaQueAma": "Música",
+    "umaCoisaQueOdeia": "Fila",
+    "materiaFavorita": "Português"
+  }
+]
